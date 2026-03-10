@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+.DS_Store
+*.log
+
+# Jupyter and data outputs
+.ipynb_checkpoints/
+*.ipynb
+RMSD_values.csv
+DBE_constraint_results.csv
+overall_confidences.csv
+boltz_outputs/
+LigandMPNN_outputs/
+LinB_outputs/
+PDB/
+PDB_corrected/
+yamls/
+

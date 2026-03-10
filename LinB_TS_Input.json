@@ -1,0 +1,22 @@
+{
+    "LinB_unfixed": {
+        "input": "./input_pdbs/LinB_TS_Motif.pdb", 
+        "ligand": "UNL",
+        "unindex": "A38,A108,A109,A132,A272",
+        "length": "250-300",
+        "select_fixed_atoms": {
+            "A38": "ND2,OD1,CG,CB,CA,N,C,O",
+            "A108": "OD1,OD2,CG,CB,CA,N,C,O",
+            "A109": "N,CA,C,O,CB,CG,CD1,CD2,NE1,CE2,CE3,CZ2,CZ3,CH2",
+            "A132": "OE1,CD,OE2,CG,CB",
+            "A272": "CB,CG,CD2,NE2,CE1,ND1",
+            "UNL": "BR1,C2,C3,BR4"
+        },
+        "select_buried": {
+            "UNL": "C2,C3,BR4"
+        },
+        "select_exposed": {
+            "UNL": "BR1"
+        }
+    }
+}

@@ -1,0 +1,6 @@
+# Entry-point CLI scripts will live in this directory:
+# - generate_rfd3.py
+# - run_ligandmpnn.py
+# - run_boltz_refolding.py
+# - filter_and_plot.py
+

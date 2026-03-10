@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linb-design-pipeline"
+version = "0.1.0"
+description = "Reproducible computational protein design pipeline for LinB dehalogenase using RFD3, LigandMPNN, and Boltz-2."
+requires-python = ">=3.10"
+readme = "README.md"
+authors = []
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["black", "ruff"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
